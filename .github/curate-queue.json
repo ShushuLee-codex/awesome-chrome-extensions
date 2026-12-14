@@ -1,10 +1,5 @@
 [
   {
-    "category": "Video & Media",
-    "name": "Improve YouTube!",
-    "line": "- **[Improve YouTube!](https://github.com/code-charity/youtube)** - Open-source YouTube customization extension with theater mode, player controls, and distraction hiding. ([Source](https://github.com/code-charity/youtube))"
-  },
-  {
     "category": "Privacy & Security",
     "name": "Cookie AutoDelete",
     "line": "- **[Cookie AutoDelete](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete)** - Automatically deletes unused cookies when tabs close while keeping whitelisted sites signed in. ([Source](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete))"

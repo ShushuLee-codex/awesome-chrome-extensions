@@ -27,6 +27,7 @@ Also using Firefox or Safari? Check out our sister lists:
 
 - **[BoBo Speed](https://speed.tihub.com/)** - Free, ad-free, open-source HTML5 video speed controller (0.1x–16x) with Skip Silence, Anti-Reset Speed Lock, 300% audio boost, A-B loop, PiP, and 36 languages. ([Chrome](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa) | [Edge](https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh) | [Source](https://github.com/crx8-com/bobo-speed))
 - **[DeArrow](https://dearrow.ajay.app/)** - Crowdsourced better titles and thumbnails on YouTube to reduce clickbait. ([Source](https://github.com/ajayyy/DeArrow))
+- **[Improve YouTube!](https://github.com/code-charity/youtube)** - Open-source YouTube customization extension with theater mode, player controls, and distraction hiding. ([Source](https://github.com/code-charity/youtube))
 - **[Return YouTube Dislike](https://returnyoutubedislike.com/)** - Restores dislike counts on YouTube videos using archived and community data. ([Source](https://github.com/Anarios/return-youtube-dislike))
 - **[SponsorBlock](https://sponsor.ajay.app/)** - Crowdsourced open-source extension to skip sponsor segments, intros, outros, and reminders in YouTube videos. ([Source](https://github.com/ajayyy/SponsorBlock))
 - **[Video Speed Controller](https://github.com/igrigorik/videospeed)** - Classic open-source HTML5 video playback speed shortcuts. ([Source](https://github.com/igrigorik/videospeed))
