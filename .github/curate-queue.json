@@ -1,10 +1,5 @@
 [
   {
-    "category": "Privacy & Security",
-    "name": "Cookie AutoDelete",
-    "line": "- **[Cookie AutoDelete](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete)** - Automatically deletes unused cookies when tabs close while keeping whitelisted sites signed in. ([Source](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete))"
-  },
-  {
     "category": "Developer Tools",
     "name": "JSON Formatter",
     "line": "- **[JSON Formatter](https://github.com/callumlocke/json-formatter)** - Open-source extension that formats raw JSON responses into clean collapsible trees. ([Source](https://github.com/callumlocke/json-formatter))"

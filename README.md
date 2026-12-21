@@ -48,6 +48,7 @@ Also using Firefox or Safari? Check out our sister lists:
 - **[Bitwarden](https://bitwarden.com/)** - Open-source password manager with cross-device sync and passkey support. ([Source](https://github.com/bitwarden/clients))
 - **[ClearURLs](https://clearurls.xyz/)** - Automatically strips tracking parameters from URLs to protect your privacy. ([Source](https://github.com/ClearURLs/Addon))
 - **[Consent-O-Matic](https://consentomatic.au.dk/)** - Automatically handles GDPR cookie consent popups based on your privacy preferences. ([Source](https://github.com/cavi-au/Consent-O-Matic))
+- **[Cookie AutoDelete](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete)** - Automatically deletes unused cookies when tabs close while keeping whitelisted sites signed in. ([Source](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete))
 - **[Decentraleyes](https://decentraleyes.org/)** - Protects against tracking through centralized free CDNs by serving common libraries locally. ([Source](https://git.synz.io/Synzvato/decentraleyes))
 - **[KeePassXC-Browser](https://keepassxc.org/)** - Official browser integration for the open-source KeePassXC password manager. ([Source](https://github.com/keepassxreboot/keepassxc-browser))
 - **[Privacy Badger](https://privacybadger.org/)** - Automatically learns to block invisible trackers from EFF. ([Source](https://github.com/EFForg/privacybadger))
